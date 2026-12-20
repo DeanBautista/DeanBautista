@@ -25,4 +25,4 @@ I like owning a feature end to end: database schema, API, and UI. Strongest on s
 
 ## Contact
 
-[Portfolio](YOUR_PORTFOLIO_URL) · [LinkedIn](https://www.linkedin.com/in/dean-paolo-bautista-6145083ba/) · [Email](mailto:deanpaolo.bautista@gmail.com)
+[Portfolio](https://dean-dev-portfolio-cozy.vercel.app) · [LinkedIn](https://www.linkedin.com/in/dean-paolo-bautista-6145083ba/) · [Email](mailto:deanpaolo.bautista@gmail.com)
